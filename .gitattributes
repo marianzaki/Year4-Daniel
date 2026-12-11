@@ -1,0 +1,2 @@
+Term[[:space:]]1/English/PPT/setting-word-mat-pack-powerpoint.pptx filter=lfs diff=lfs merge=lfs -text
+Term[[:space:]]1/Arabic/PPT/*.pptx filter=lfs diff=lfs merge=lfs -text
